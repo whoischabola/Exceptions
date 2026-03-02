@@ -119,7 +119,7 @@ public class Concierto {
     }
 
 
-        public boolean entradasDisponibles() {
+    public boolean entradasDisponibles() {
         // Si el número de entradas en la lista es menor al tope permitido...
         if (this.entradasVendidas.size() < this.aforoMaximo) {
             return true;  // ¡Hay sitio!
@@ -128,10 +128,12 @@ public class Concierto {
 
         }
     }
+
     @Override
     public String toString() {
         return "Concierto de " + artista + " en " + ciudad;
     }
+}
 
 
 
